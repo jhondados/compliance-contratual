@@ -1,5 +1,7 @@
 # ⚖️ Compliance Contratual
 
+> 📚 **Study project · simulated data.** Built to explore the architecture and trade-offs; figures shown come from simulated scenarios, not from client results. Live demo: https://jhondados.github.io/portfolio/demos/compliance-contratual/
+
 > Monitoramento de compliance contratual com IA. Acompanha obrigações, prazos e renovações, alertando antes de vencimentos críticos.
 
 **🌐 Demo ao vivo (web app interativo):** https://jhondados.github.io/compliance-contratual/
